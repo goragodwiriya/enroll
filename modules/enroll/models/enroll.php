@@ -400,7 +400,7 @@ class Model extends \Kotchasan\Model
      */
     public static function barcodePng($code, $height = 40, $fontSize = 9)
     {
-        $font = ROOT_PATH.'Now/css/fonts/leelawad.ttf';
+        $font = ROOT_PATH.'Now/css/fonts/sarabun/Sarabun-Regular.ttf';
         if (!is_file($font)) {
             $fontSize = 0;
         }
